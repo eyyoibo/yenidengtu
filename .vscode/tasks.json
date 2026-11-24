@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "npm install and build",
+			"type": "shell",
+			"command": "npm install; if ($?) { npm run build }",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "npm build verification",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
